@@ -37,22 +37,22 @@ Total: **9,981** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,167 · **Forks**: 122 · **Open issues**: 381 · **Contributors**: 4
+- **Stars**: 2,167 · **Forks**: 122 · **Open issues**: 382 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 4 · **Open PRs**: 2 · **Closed issues**: 243 · **Open issues**: 138 · **Commits**: 601
+- **Releases**: 12 · **Merged PRs**: 4 · **Open PRs**: 2 · **Closed issues**: 243 · **Open issues**: 139 · **Commits**: 601
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 7 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 9 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 1 | 0 | 16 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 1 | 1 | 37 | 0 |
-| last720d | 2024-12-09 | 1 | 0 | 1 | 9 | 96 | 4 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 3 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 8 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 9 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 1 | 0 | 17 | 0 |
+| 360d | 2025-12-05 | 0 | 0 | 1 | 1 | 38 | 0 |
+| last720d | 2024-12-10 | 1 | 0 | 1 | 9 | 96 | 4 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for cpufetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:13:09Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:11:25Z._
