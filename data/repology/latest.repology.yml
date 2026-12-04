@@ -1,14 +1,12 @@
-- repo: nix_stable_24_05
-  srcname: cpufetch
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: cpufetch
   visiblename: cpufetch
-  version: "1.05"
+  version: "1.07"
   origversion: null
-  status: outdated
-  summary: Simplistic yet fancy CPU architecture fetching tool
+  status: newest
   maintainers:
-    - '"^"@regexmail.net'
-  licenses:
-    - GPL-2.0-only
+    - volkerdi@slackware.com
 - repo: alpine_edge
   subrepo: community
   srcname: cpufetch
@@ -246,20 +244,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: cpufetch
-  binnames:
-    - cpufetch
-  visiblename: cpufetch
-  version: "1.06"
-  origversion: 1.06-1.fc41
-  status: legacy
-  summary: Simple tool for determining CPU architecture
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: cpufetch
   binnames:
@@ -273,14 +257,14 @@
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: cpufetch
   binnames:
     - cpufetch
   visiblename: cpufetch
   version: "1.06"
-  origversion: 1.06-2.fc42
+  origversion: 1.06-1.fc41
   status: legacy
   summary: Simple tool for determining CPU architecture
   licenses:
@@ -296,6 +280,20 @@
   version: "1.07"
   origversion: 1.07-1.fc42
   status: newest
+  summary: Simple tool for determining CPU architecture
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: cpufetch
+  binnames:
+    - cpufetch
+  visiblename: cpufetch
+  version: "1.06"
+  origversion: 1.06-2.fc42
+  status: legacy
   summary: Simple tool for determining CPU architecture
   licenses:
     - GPL-2.0-only
@@ -497,6 +495,17 @@
   summary: Simple yet fancy CPU architecture fetching tool
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_24_05
+  srcname: cpufetch
+  visiblename: cpufetch
+  version: "1.05"
+  origversion: null
+  status: outdated
+  summary: Simplistic yet fancy CPU architecture fetching tool
+  maintainers:
+    - '"^"@regexmail.net'
+  licenses:
+    - GPL-2.0-only
 - repo: nix_stable_24_11
   srcname: cpufetch
   visiblename: cpufetch
@@ -531,6 +540,17 @@
   licenses:
     - GPL-2.0-only
 - repo: nix_stable_26_05
+  srcname: cpufetch
+  visiblename: cpufetch
+  version: "1.07"
+  origversion: null
+  status: newest
+  summary: Simplistic yet fancy CPU architecture fetching tool
+  maintainers:
+    - '"^"@regexmail.net'
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_11
   srcname: cpufetch
   visiblename: cpufetch
   version: "1.07"
@@ -616,17 +636,6 @@
     - GPL-2.0-only
   categories:
     - Productivity/Text/Utilities
-- repo: parabola
-  subrepo: extra
-  srcname: cpufetch
-  binname: cpufetch
-  visiblename: cpufetch
-  version: "1.07"
-  origversion: 1.07-1
-  status: newest
-  summary: Simple yet fancy CPU architecture fetching tool
-  licenses:
-    - GPL-2.0-or-later
 - repo: parrot
   subrepo: parrot/main
   srcname: cpufetch
@@ -735,15 +744,6 @@
     - system
 - repo: slackware_current
   subrepo: slackware
-  binname: cpufetch
-  visiblename: cpufetch
-  version: "1.07"
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
   binname: cpufetch
   visiblename: cpufetch
   version: "1.07"
