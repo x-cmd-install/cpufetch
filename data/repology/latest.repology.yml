@@ -1,12 +1,36 @@
-- repo: slackware64_current
-  subrepo: slackware64
+- repo: chocolatey
+  binname: cpufetch
+  visiblename: Cpufetch
+  version: 1.0.0
+  origversion: null
+  status: outdated
+  summary: Simplistic yet fancy CPU architecture fetching tool
+- repo: alpine_3_25
+  subrepo: community
+  srcname: cpufetch
   binname: cpufetch
   visiblename: cpufetch
   version: "1.07"
-  origversion: null
+  origversion: 1.07-r0
   status: newest
+  summary: simple yet fancy CPU architecture fetching tool
   maintainers:
-    - volkerdi@slackware.com
+    - mps@arvanta.net
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: cpufetch
+  binname: cpufetch-doc
+  visiblename: cpufetch-doc
+  version: "1.07"
+  origversion: 1.07-r0
+  status: newest
+  summary: simple yet fancy CPU architecture fetching tool (documentation)
+  maintainers:
+    - mps@arvanta.net
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: cpufetch
@@ -100,13 +124,6 @@
     - drnoob@aur
   licenses:
     - MIT
-- repo: chocolatey
-  binname: cpufetch
-  visiblename: Cpufetch
-  version: 1.0.0
-  origversion: null
-  status: outdated
-  summary: Simplistic yet fancy CPU architecture fetching tool
 - repo: debian_12
   subrepo: bookworm/main
   srcname: cpufetch
@@ -244,20 +261,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: cpufetch
-  binnames:
-    - cpufetch
-  visiblename: cpufetch
-  version: "1.07"
-  origversion: 1.07-1.fc41
-  status: newest
-  summary: Simple tool for determining CPU architecture
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: cpufetch
   binnames:
@@ -271,14 +274,14 @@
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: updates
   srcname: cpufetch
   binnames:
     - cpufetch
   visiblename: cpufetch
   version: "1.07"
-  origversion: 1.07-1.fc42
+  origversion: 1.07-1.fc41
   status: newest
   summary: Simple tool for determining CPU architecture
   licenses:
@@ -299,15 +302,15 @@
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: fedora_43
-  subrepo: release
+- repo: fedora_42
+  subrepo: updates
   srcname: cpufetch
   binnames:
     - cpufetch
   visiblename: cpufetch
-  version: "1.06"
-  origversion: 1.06-3.fc43
-  status: legacy
+  version: "1.07"
+  origversion: 1.07-1.fc42
+  status: newest
   summary: Simple tool for determining CPU architecture
   licenses:
     - GPL-2.0-only
@@ -322,6 +325,20 @@
   version: "1.07"
   origversion: 1.07-1.fc43
   status: newest
+  summary: Simple tool for determining CPU architecture
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: cpufetch
+  binnames:
+    - cpufetch
+  visiblename: cpufetch
+  version: "1.06"
+  origversion: 1.06-3.fc43
+  status: legacy
   summary: Simple tool for determining CPU architecture
   licenses:
     - GPL-2.0-only
@@ -637,7 +654,7 @@
   categories:
     - Productivity/Text/Utilities
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: cpufetch
   binnames:
     - cpufetch
@@ -650,7 +667,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: cpufetch
   binnames:
     - cpufetch
@@ -744,6 +761,15 @@
     - system
 - repo: slackware_current
   subrepo: slackware
+  binname: cpufetch
+  visiblename: cpufetch
+  version: "1.07"
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
   binname: cpufetch
   visiblename: cpufetch
   version: "1.07"
