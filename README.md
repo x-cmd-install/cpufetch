@@ -47,12 +47,12 @@ Total: **9,981** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 8 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 10 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 1 | 0 | 17 | 0 |
-| 360d | 2025-12-17 | 0 | 0 | 1 | 1 | 38 | 0 |
-| last720d | 2024-12-22 | 1 | 0 | 1 | 8 | 96 | 4 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 3 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 8 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 1 | 0 | 10 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 1 | 0 | 17 | 0 |
+| 360d | 2025-12-18 | 0 | 0 | 1 | 1 | 37 | 0 |
+| last720d | 2024-12-23 | 1 | 0 | 1 | 8 | 96 | 4 |
 
 ## Release assets
 
@@ -64,6 +64,25 @@ Total: **9,981** lines of code across **72** files in the top 5 languages.
 | [cpufetch_x86-64_windows.exe](https://github.com/Dr-Noob/cpufetch/releases/download/v1.07/cpufetch_x86-64_windows.exe) | 255.0 KiB | `native/win/x64` |
 | [cpufetch_x86_linux](https://github.com/Dr-Noob/cpufetch/releases/download/v1.07/cpufetch_x86_linux) | 1.1 MiB | `other` |
 
+## Distribution status
+
+Reported by **75** distros on [repology.org](https://repology.org/project/cpufetch). **45** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.07` | ✅ latest |
+| Debian 14 | `1.07` | ✅ latest |
+| Debian 13 | `1.06` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.07` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.05` | ⚠️ outdated |
+| Arch | `1.07` | ✅ latest |
+| Homebrew | `1.07` | ✅ latest |
+| Fedora rawhide | `1.07` | ✅ latest |
+| Nix unstable | `1.07` | ✅ latest |
+| Void | `1.07` | ✅ latest |
+| Alpine edge | `1.07` | ✅ latest |
+| openSUSE Tumbleweed | `1.07` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for cpufetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cpufetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +92,4 @@ Install metadata for cpufetch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:04:22Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:13:12Z._
